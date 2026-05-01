@@ -1,0 +1,271 @@
+text_id,language,model,entity_text,entity_label,start_char,end_char
+1,en,spaCy xx_ent_wiki_sm,IPCC,MISC,4,8
+1,en,spaCy xx_ent_wiki_sm,Sixth Assessment Report,MISC,22,45
+1,en,spaCy xx_ent_wiki_sm,Celsius,PER,119,126
+1,en,spaCy xx_ent_wiki_sm,Antonio Guterres,PER,283,299
+1,en,spaCy xx_ent_wiki_sm,COP,ORG,428,431
+2,en,spaCy xx_ent_wiki_sm,COP28,LOC,3,8
+2,en,spaCy xx_ent_wiki_sm,Dubai,LOC,12,17
+2,en,spaCy xx_ent_wiki_sm,United Arab Emirates,ORG,103,123
+3,en,spaCy xx_ent_wiki_sm,World Bank,ORG,4,14
+3,en,spaCy xx_ent_wiki_sm,Sub-Saharan Africa,ORG,111,129
+3,en,spaCy xx_ent_wiki_sm,South Asia,LOC,134,144
+3,en,spaCy xx_ent_wiki_sm,World Bank,ORG,276,286
+3,en,spaCy xx_ent_wiki_sm,Ajay Banga,PER,297,307
+4,en,spaCy xx_ent_wiki_sm,Jordan,PER,0,6
+4,en,spaCy xx_ent_wiki_sm,National Climate Change Policy,ORG,9,39
+4,en,spaCy xx_ent_wiki_sm,Ministry of Environment,ORG,270,293
+4,en,spaCy xx_ent_wiki_sm,UNDP,ORG,339,343
+4,en,spaCy xx_ent_wiki_sm,European Union,ORG,352,366
+5,en,spaCy xx_ent_wiki_sm,UNFCCC,ORG,0,6
+5,en,spaCy xx_ent_wiki_sm,Simon Stiell,PER,27,39
+5,en,spaCy xx_ent_wiki_sm,Bonn Climate Change Conference,ORG,67,97
+5,en,spaCy xx_ent_wiki_sm,Paris Agreement,ORG,191,206
+5,en,spaCy xx_ent_wiki_sm,NDCs,MISC,269,273
+6,en,spaCy xx_ent_wiki_sm,European Union,ORG,4,18
+6,en,spaCy xx_ent_wiki_sm,Carbon Border Adjustment Mechanism,MISC,21,55
+6,en,spaCy xx_ent_wiki_sm,EU,ORG,275,277
+7,en,spaCy xx_ent_wiki_sm,United Nations General Assembly,ORG,23,54
+7,en,spaCy xx_ent_wiki_sm,Climate Ambition Summit,MISC,66,89
+7,en,spaCy xx_ent_wiki_sm,New York,LOC,93,101
+7,en,spaCy xx_ent_wiki_sm,Paris Agreement,ORG,362,377
+8,en,spaCy xx_ent_wiki_sm,FAO,ORG,0,3
+8,en,spaCy xx_ent_wiki_sm,State of Food and Agriculture,ORG,18,47
+8,en,spaCy xx_ent_wiki_sm,FAO,ORG,296,299
+8,en,spaCy xx_ent_wiki_sm,Qu Dongyu,PER,317,326
+9,en,spaCy xx_ent_wiki_sm,Green Climate Fund,ORG,4,22
+9,en,spaCy xx_ent_wiki_sm,Songdo,LOC,109,115
+9,en,spaCy xx_ent_wiki_sm,South Korea,LOC,117,128
+9,en,spaCy xx_ent_wiki_sm,Bangladesh,LOC,201,211
+9,en,spaCy xx_ent_wiki_sm,Congo Basin,LOC,259,270
+9,en,spaCy xx_ent_wiki_sm,Jordan,LOC,316,322
+10,en,spaCy xx_ent_wiki_sm,China's,MISC,0,7
+10,en,spaCy xx_ent_wiki_sm,Xie Zhenhua,PER,41,52
+10,en,spaCy xx_ent_wiki_sm,US Climate Envoy,ORG,62,78
+10,en,spaCy xx_ent_wiki_sm,John Kerry,PER,79,89
+10,en,spaCy xx_ent_wiki_sm,Sunnylands,LOC,93,103
+10,en,spaCy xx_ent_wiki_sm,California,LOC,105,115
+10,en,spaCy xx_ent_wiki_sm,Paris Agreement,ORG,225,240
+10,en,spaCy xx_ent_wiki_sm,COP28,MISC,395,400
+11,en,spaCy xx_ent_wiki_sm,NASA,ORG,15,19
+11,en,spaCy xx_ent_wiki_sm,Goddard Institute for Space Studies,ORG,22,57
+11,en,spaCy xx_ent_wiki_sm,Celsius,PER,156,163
+11,en,spaCy xx_ent_wiki_sm,El Nino,LOC,198,205
+11,en,spaCy xx_ent_wiki_sm,Southern Europe,LOC,311,326
+11,en,spaCy xx_ent_wiki_sm,North Africa,LOC,328,340
+11,en,spaCy xx_ent_wiki_sm,Middle East,LOC,350,361
+12,en,spaCy xx_ent_wiki_sm,Science,MISC,21,28
+12,en,spaCy xx_ent_wiki_sm,Greenland Ice Sheet,ORG,60,79
+12,en,spaCy xx_ent_wiki_sm,GRACE,MISC,213,218
+12,en,spaCy xx_ent_wiki_sm,GRACE-FO,MISC,223,231
+13,en,spaCy xx_ent_wiki_sm,Arctic,LOC,4,10
+13,en,spaCy xx_ent_wiki_sm,National Snow and,ORG,103,120
+13,en,spaCy xx_ent_wiki_sm,Boulder,LOC,140,147
+13,en,spaCy xx_ent_wiki_sm,Colorado,LOC,149,157
+13,en,spaCy xx_ent_wiki_sm,Arctic,LOC,194,200
+14,en,spaCy xx_ent_wiki_sm,Great Barrier Reef Foundation,LOC,25,54
+14,en,spaCy xx_ent_wiki_sm,Celsius,PER,176,183
+14,en,spaCy xx_ent_wiki_sm,surveyed,LOC,266,274
+15,en,spaCy xx_ent_wiki_sm,Max Planck Institute for Meteorology,ORG,16,52
+15,en,spaCy xx_ent_wiki_sm,Nature Geoscience,MISC,75,92
+15,en,spaCy xx_ent_wiki_sm,Atlantic Meridional Overturning Circulation,ORG,110,153
+15,en,spaCy xx_ent_wiki_sm,AMOC,ORG,204,208
+15,en,spaCy xx_ent_wiki_sm,North Atlantic,LOC,255,269
+15,en,spaCy xx_ent_wiki_sm,Northern Europe,LOC,326,341
+15,en,spaCy xx_ent_wiki_sm,US East Coast,ORG,412,425
+16,en,spaCy xx_ent_wiki_sm,CO2,MISC,12,15
+16,en,spaCy xx_ent_wiki_sm,Mauna Loa Observatory,LOC,38,59
+16,en,spaCy xx_ent_wiki_sm,Hawaii,LOC,63,69
+16,en,spaCy xx_ent_wiki_sm,NOAA,ORG,128,132
+17,en,spaCy xx_ent_wiki_sm,University of Leeds,ORG,21,40
+17,en,spaCy xx_ent_wiki_sm,Geophysical Research Letters,ORG,220,248
+17,en,spaCy xx_ent_wiki_sm,Himalayan,PER,301,310
+18,en,spaCy xx_ent_wiki_sm,World Meteorological Organization,ORG,4,37
+18,en,spaCy xx_ent_wiki_sm,WMO,ORG,317,320
+18,en,spaCy xx_ent_wiki_sm,Celeste Saulo,PER,339,352
+19,en,spaCy xx_ent_wiki_sm,Proceedings of the National Academy of Sciences,MISC,15,62
+19,en,spaCy xx_ent_wiki_sm,Siberia,LOC,93,100
+19,en,spaCy xx_ent_wiki_sm,Alaska,LOC,105,111
+19,en,spaCy xx_ent_wiki_sm,CO2,MISC,157,160
+20,en,spaCy xx_ent_wiki_sm,Potsdam Institute for Climate Impact Research,ORG,18,63
+20,en,spaCy xx_ent_wiki_sm,Greenland Ice Sheet,ORG,217,236
+20,en,spaCy xx_ent_wiki_sm,West Antarctic Ice Sheet,ORG,242,266
+20,en,spaCy xx_ent_wiki_sm,Atlantic Meridional Overturning Circulation,ORG,321,364
+20,en,spaCy xx_ent_wiki_sm,Science,MISC,393,400
+79,ar,spaCy xx_ent_wiki_sm,وأكد التقرير,PER,159,171
+80,ar,spaCy xx_ent_wiki_sm,وقّع الأردن,MISC,0,11
+80,ar,spaCy xx_ent_wiki_sm,وأكد وزير,PER,252,261
+83,ar,spaCy xx_ent_wiki_sm,ويرتبط,PER,146,152
+84,ar,spaCy xx_ent_wiki_sm,وتهدف,MISC,159,164
+84,ar,spaCy xx_ent_wiki_sm,دول,ORG,260,263
+85,ar,spaCy xx_ent_wiki_sm,يُدار,MISC,223,228
+86,ar,spaCy xx_ent_wiki_sm,وساهمت,PER,187,193
+87,ar,spaCy xx_ent_wiki_sm,نُشرت,MISC,11,16
+88,ar,spaCy xx_ent_wiki_sm,ويمثل,LOC,125,130
+89,ar,spaCy xx_ent_wiki_sm,وثّق,ORG,0,4
+89,ar,spaCy xx_ent_wiki_sm,وتجاوزت درجات,PER,110,123
+92,ar,spaCy xx_ent_wiki_sm,ودُفعت,MISC,125,131
+93,ar,spaCy xx_ent_wiki_sm,قدّر,LOC,0,4
+95,ar,spaCy xx_ent_wiki_sm,وأفادت دائرة,PER,132,144
+96,ar,spaCy xx_ent_wiki_sm,متر مكعب,PER,166,174
+96,ar,spaCy xx_ent_wiki_sm,ويهدد الجمع,PER,176,187
+97,ar,spaCy xx_ent_wiki_sm,وقُدرت,MISC,144,150
+98,ar,spaCy xx_ent_wiki_sm,حذّر,MISC,0,4
+98,ar,spaCy xx_ent_wiki_sm,قد خفض,PER,74,80
+1,en,HF Davlan/xlm-roberta-base-wikiann-ner,Antonio Guterres,PER,283,299
+1,en,HF Davlan/xlm-roberta-base-wikiann-ner,COP,ORG,428,431
+2,en,HF Davlan/xlm-roberta-base-wikiann-ner,COP,ORG,3,6
+2,en,HF Davlan/xlm-roberta-base-wikiann-ner,Dubai,LOC,12,17
+2,en,HF Davlan/xlm-roberta-base-wikiann-ner,United Arab Emirates,PER,103,123
+2,en,HF Davlan/xlm-roberta-base-wikiann-ner,cy,PER,132,134
+3,en,HF Davlan/xlm-roberta-base-wikiann-ner,World Bank,ORG,4,14
+3,en,HF Davlan/xlm-roberta-base-wikiann-ner,Sub-Saharan Africa,LOC,111,129
+3,en,HF Davlan/xlm-roberta-base-wikiann-ner,South Asia,LOC,134,144
+3,en,HF Davlan/xlm-roberta-base-wikiann-ner,World Bank President,ORG,276,296
+3,en,HF Davlan/xlm-roberta-base-wikiann-ner,Ajay Banga,PER,297,307
+4,en,HF Davlan/xlm-roberta-base-wikiann-ner,National Climate Change Policy,ORG,9,39
+4,en,HF Davlan/xlm-roberta-base-wikiann-ner,Ministry of Environment,ORG,270,293
+4,en,HF Davlan/xlm-roberta-base-wikiann-ner,UNDP,ORG,339,343
+4,en,HF Davlan/xlm-roberta-base-wikiann-ner,European Union,ORG,352,366
+5,en,HF Davlan/xlm-roberta-base-wikiann-ner,UNFCCC Executive Secretary,ORG,0,26
+5,en,HF Davlan/xlm-roberta-base-wikiann-ner,Simon Stiell,PER,27,39
+5,en,HF Davlan/xlm-roberta-base-wikiann-ner,Bonn Climate Change Conference,ORG,67,97
+5,en,HF Davlan/xlm-roberta-base-wikiann-ner,Paris Agreement,ORG,191,206
+6,en,HF Davlan/xlm-roberta-base-wikiann-ner,European Union,ORG,4,18
+6,en,HF Davlan/xlm-roberta-base-wikiann-ner,s,ORG,19,20
+6,en,HF Davlan/xlm-roberta-base-wikiann-ner,Carbon Border Adjustment Mechanism,ORG,21,55
+6,en,HF Davlan/xlm-roberta-base-wikiann-ner,EU climate ambition,ORG,275,294
+7,en,HF Davlan/xlm-roberta-base-wikiann-ner,United Nations General Assembly,ORG,23,54
+7,en,HF Davlan/xlm-roberta-base-wikiann-ner,Climate Ambition Summit,ORG,66,89
+7,en,HF Davlan/xlm-roberta-base-wikiann-ner,New York,LOC,93,101
+7,en,HF Davlan/xlm-roberta-base-wikiann-ner,Paris Agreement,ORG,362,377
+8,en,HF Davlan/xlm-roberta-base-wikiann-ner,FAO,ORG,0,3
+8,en,HF Davlan/xlm-roberta-base-wikiann-ner,State of Food and Agriculture 2023,ORG,18,52
+8,en,HF Davlan/xlm-roberta-base-wikiann-ner,Qu Dongyu,PER,317,326
+9,en,HF Davlan/xlm-roberta-base-wikiann-ner,Green Climate Fund,ORG,4,22
+9,en,HF Davlan/xlm-roberta-base-wikiann-ner,Songdo,LOC,109,115
+9,en,HF Davlan/xlm-roberta-base-wikiann-ner,South Korea,LOC,117,128
+9,en,HF Davlan/xlm-roberta-base-wikiann-ner,Bangladesh,LOC,201,211
+9,en,HF Davlan/xlm-roberta-base-wikiann-ner,Congo Basin,LOC,259,270
+9,en,HF Davlan/xlm-roberta-base-wikiann-ner,Jordan,LOC,316,322
+10,en,HF Davlan/xlm-roberta-base-wikiann-ner,China's Special Envoy for Climate Change,ORG,0,40
+10,en,HF Davlan/xlm-roberta-base-wikiann-ner,Xie Zhenhua,PER,41,52
+10,en,HF Davlan/xlm-roberta-base-wikiann-ner,US Climate Envoy,ORG,62,78
+10,en,HF Davlan/xlm-roberta-base-wikiann-ner,John Kerry,PER,79,89
+10,en,HF Davlan/xlm-roberta-base-wikiann-ner,"Sunnylands, California",LOC,93,115
+10,en,HF Davlan/xlm-roberta-base-wikiann-ner,Paris Agreement,ORG,225,240
+10,en,HF Davlan/xlm-roberta-base-wikiann-ner,COP28,ORG,395,400
+11,en,HF Davlan/xlm-roberta-base-wikiann-ner,NASA,ORG,15,19
+11,en,HF Davlan/xlm-roberta-base-wikiann-ner,Goddard Institute for Space Studies,ORG,22,57
+11,en,HF Davlan/xlm-roberta-base-wikiann-ner,El Nino,ORG,198,205
+11,en,HF Davlan/xlm-roberta-base-wikiann-ner,Southern Europe,LOC,311,326
+11,en,HF Davlan/xlm-roberta-base-wikiann-ner,North Africa,LOC,328,340
+11,en,HF Davlan/xlm-roberta-base-wikiann-ner,Middle East,LOC,350,361
+12,en,HF Davlan/xlm-roberta-base-wikiann-ner,Science,ORG,21,28
+12,en,HF Davlan/xlm-roberta-base-wikiann-ner,Greenland Ice,LOC,60,73
+12,en,HF Davlan/xlm-roberta-base-wikiann-ner,She,ORG,74,77
+12,en,HF Davlan/xlm-roberta-base-wikiann-ner,et,LOC,77,79
+12,en,HF Davlan/xlm-roberta-base-wikiann-ner,satellite gravimetry,ORG,178,198
+12,en,HF Davlan/xlm-roberta-base-wikiann-ner,GRACE,ORG,213,218
+12,en,HF Davlan/xlm-roberta-base-wikiann-ner,GRACE-FO,ORG,223,231
+13,en,HF Davlan/xlm-roberta-base-wikiann-ner,Arctic sea ice extent,LOC,4,25
+13,en,HF Davlan/xlm-roberta-base-wikiann-ner,National Snow and Ice Data Center,ORG,103,136
+13,en,HF Davlan/xlm-roberta-base-wikiann-ner,"Boulder, Colorado",LOC,140,157
+13,en,HF Davlan/xlm-roberta-base-wikiann-ner,Ar,LOC,194,196
+14,en,HF Davlan/xlm-roberta-base-wikiann-ner,biologi,ORG,7,14
+14,en,HF Davlan/xlm-roberta-base-wikiann-ner,Great Barrier Reef Foundation,ORG,25,54
+15,en,HF Davlan/xlm-roberta-base-wikiann-ner,Max Planck Institute for Meteorology,ORG,16,52
+15,en,HF Davlan/xlm-roberta-base-wikiann-ner,Nature Geoscience,ORG,75,92
+15,en,HF Davlan/xlm-roberta-base-wikiann-ner,Atlantic Meridional Overturning Circulation,ORG,110,153
+15,en,HF Davlan/xlm-roberta-base-wikiann-ner,North Atlantic,LOC,255,269
+15,en,HF Davlan/xlm-roberta-base-wikiann-ner,Northern Europe,LOC,326,341
+15,en,HF Davlan/xlm-roberta-base-wikiann-ner,US East Coast,LOC,412,425
+16,en,HF Davlan/xlm-roberta-base-wikiann-ner,Atmos,ORG,0,5
+16,en,HF Davlan/xlm-roberta-base-wikiann-ner,CO2,ORG,12,15
+16,en,HF Davlan/xlm-roberta-base-wikiann-ner,Mauna Loa Observatory,ORG,38,59
+16,en,HF Davlan/xlm-roberta-base-wikiann-ner,Hawaii,LOC,63,69
+16,en,HF Davlan/xlm-roberta-base-wikiann-ner,NOAA,ORG,128,132
+17,en,HF Davlan/xlm-roberta-base-wikiann-ner,University of Leeds,ORG,21,40
+17,en,HF Davlan/xlm-roberta-base-wikiann-ner,Geophysical Research Letters,ORG,220,248
+17,en,HF Davlan/xlm-roberta-base-wikiann-ner,Himalaya,LOC,301,309
+18,en,HF Davlan/xlm-roberta-base-wikiann-ner,World Meteorological Organization,ORG,4,37
+18,en,HF Davlan/xlm-roberta-base-wikiann-ner,mean sea level,ORG,59,73
+18,en,HF Davlan/xlm-roberta-base-wikiann-ner,The,ORG,174,177
+18,en,HF Davlan/xlm-roberta-base-wikiann-ner,r,ORG,177,178
+18,en,HF Davlan/xlm-roberta-base-wikiann-ner,expansion of ocean water,ORG,182,206
+18,en,HF Davlan/xlm-roberta-base-wikiann-ner,Cele,PER,339,343
+18,en,HF Davlan/xlm-roberta-base-wikiann-ner,ste Saulo,PER,343,352
+19,en,HF Davlan/xlm-roberta-base-wikiann-ner,Proceedings of the National Academy of Sciences,ORG,15,62
+19,en,HF Davlan/xlm-roberta-base-wikiann-ner,Siberia,LOC,93,100
+19,en,HF Davlan/xlm-roberta-base-wikiann-ner,Alaska,LOC,105,111
+19,en,HF Davlan/xlm-roberta-base-wikiann-ner,CO,ORG,157,159
+19,en,HF Davlan/xlm-roberta-base-wikiann-ner,met,ORG,226,229
+20,en,HF Davlan/xlm-roberta-base-wikiann-ner,Potsdam Institute for Climate Impact Research,ORG,18,63
+20,en,HF Davlan/xlm-roberta-base-wikiann-ner,Greenland Ice Sheet,LOC,217,236
+20,en,HF Davlan/xlm-roberta-base-wikiann-ner,West Antarctic Ice Sheet,LOC,242,266
+20,en,HF Davlan/xlm-roberta-base-wikiann-ner,Atlantic Meridional Overturning Circulation,LOC,321,364
+20,en,HF Davlan/xlm-roberta-base-wikiann-ner,Science,ORG,393,400
+79,ar,HF Davlan/xlm-roberta-base-wikiann-ner,الهيئة الحكومية الدولية المعنية بتغير المناخ,ORG,6,50
+80,ar,HF Davlan/xlm-roberta-base-wikiann-ner,الأردن,LOC,5,11
+80,ar,HF Davlan/xlm-roberta-base-wikiann-ner,البنك الدولي,ORG,29,41
+80,ar,HF Davlan/xlm-roberta-base-wikiann-ner,وادي الأردن,LOC,154,165
+80,ar,HF Davlan/xlm-roberta-base-wikiann-ner,البيئة الأردن,PER,262,275
+81,ar,HF Davlan/xlm-roberta-base-wikiann-ner,مؤتمر الأطراف الثامن والعشرين,ORG,3,32
+81,ar,HF Davlan/xlm-roberta-base-wikiann-ner,دبي,LOC,44,47
+82,ar,HF Davlan/xlm-roberta-base-wikiann-ner,منظمة الأغذية والزراعة,ORG,6,28
+82,ar,HF Davlan/xlm-roberta-base-wikiann-ner,المناخ,LOC,90,96
+83,ar,HF Davlan/xlm-roberta-base-wikiann-ner,الأمم المتحدة,ORG,7,20
+83,ar,HF Davlan/xlm-roberta-base-wikiann-ner,كونمينغ-مونتريال العالمي للتنوع البيولوجي,ORG,26,67
+84,ar,HF Davlan/xlm-roberta-base-wikiann-ner,الاتحاد الأوروبي,ORG,5,21
+84,ar,HF Davlan/xlm-roberta-base-wikiann-ner,تعديل,ORG,27,32
+84,ar,HF Davlan/xlm-roberta-base-wikiann-ner,حدود الكربون,ORG,33,45
+85,ar,HF Davlan/xlm-roberta-base-wikiann-ner,البرلمان الأردني,ORG,5,21
+85,ar,HF Davlan/xlm-roberta-base-wikiann-ner,قانون الطاقة المتجددة وكفاءة الطاقة,ORG,26,61
+85,ar,HF Davlan/xlm-roberta-base-wikiann-ner,البنك المركزي الأردني,ORG,233,254
+86,ar,HF Davlan/xlm-roberta-base-wikiann-ner,معهد غودارد لدراسات الفضاء,ORG,14,40
+86,ar,HF Davlan/xlm-roberta-base-wikiann-ner,ناسا,ORG,55,59
+86,ar,HF Davlan/xlm-roberta-base-wikiann-ner,جنوب أوروبا,LOC,262,273
+86,ar,HF Davlan/xlm-roberta-base-wikiann-ner,شمال أفريقيا,LOC,275,287
+86,ar,HF Davlan/xlm-roberta-base-wikiann-ner,شرق الأوسط,LOC,291,301
+87,ar,HF Davlan/xlm-roberta-base-wikiann-ner,ساينس,ORG,25,30
+87,ar,HF Davlan/xlm-roberta-base-wikiann-ner,ال,LOC,34,36
+87,ar,HF Davlan/xlm-roberta-base-wikiann-ner,غطاء الجليدي,LOC,36,48
+87,ar,HF Davlan/xlm-roberta-base-wikiann-ner,غرينلاند,LOC,52,60
+87,ar,HF Davlan/xlm-roberta-base-wikiann-ner,سطح البحر,ORG,180,189
+88,ar,HF Davlan/xlm-roberta-base-wikiann-ner,ث,ORG,10,11
+88,ar,HF Davlan/xlm-roberta-base-wikiann-ner,اني أكسيد الكربون,ORG,11,28
+88,ar,HF Davlan/xlm-roberta-base-wikiann-ner,لاف,ORG,35,38
+88,ar,HF Davlan/xlm-roberta-base-wikiann-ner,للإدارة الوطنية للمحيطات والغلاف الجوي,ORG,85,123
+88,ar,HF Davlan/xlm-roberta-base-wikiann-ner,الثورة الصناعية,ORG,167,182
+89,ar,HF Davlan/xlm-roberta-base-wikiann-ner,الأحياء البحرية,ORG,11,26
+89,ar,HF Davlan/xlm-roberta-base-wikiann-ner,الحيد المرجاني العظيم,LOC,59,80
+90,ar,HF Davlan/xlm-roberta-base-wikiann-ner,معهد بوتسدام لأبحاث,ORG,18,37
+90,ar,HF Davlan/xlm-roberta-base-wikiann-ner,الغطاء الجليدي,LOC,143,157
+90,ar,HF Davlan/xlm-roberta-base-wikiann-ner,غرينلاند,LOC,161,169
+90,ar,HF Davlan/xlm-roberta-base-wikiann-ner,القارة القطبية الجنوبية,LOC,175,198
+90,ar,HF Davlan/xlm-roberta-base-wikiann-ner,التربة الصقيعية,LOC,241,256
+90,ar,HF Davlan/xlm-roberta-base-wikiann-ner,سيبيريا,LOC,260,267
+91,ar,HF Davlan/xlm-roberta-base-wikiann-ner,المنظمة العالمية للأرصاد الجوية,ORG,5,36
+91,ar,HF Davlan/xlm-roberta-base-wikiann-ner,مستوى سطح البحر العالمي,ORG,49,72
+92,ar,HF Davlan/xlm-roberta-base-wikiann-ner,القمر الاصطناعي كوبرنيكوس,ORG,13,38
+92,ar,HF Davlan/xlm-roberta-base-wikiann-ner,الثورة الصناعية,ORG,108,123
+92,ar,HF Davlan/xlm-roberta-base-wikiann-ner,ظاهر,LOC,159,163
+92,ar,HF Davlan/xlm-roberta-base-wikiann-ner,النينو,LOC,165,171
+92,ar,HF Davlan/xlm-roberta-base-wikiann-ner,صحراء الكبرى,LOC,187,199
+92,ar,HF Davlan/xlm-roberta-base-wikiann-ner,القارة القطبية الجنوبية,LOC,230,253
+93,ar,HF Davlan/xlm-roberta-base-wikiann-ner,مشروع الكربون العالمي,ORG,5,26
+93,ar,HF Davlan/xlm-roberta-base-wikiann-ner,ثاني أكسيد الكربون,ORG,46,64
+93,ar,HF Davlan/xlm-roberta-base-wikiann-ner,الهند,LOC,227,232
+93,ar,HF Davlan/xlm-roberta-base-wikiann-ner,ين,LOC,237,239
+94,ar,HF Davlan/xlm-roberta-base-wikiann-ner,البحر الميت,LOC,4,15
+94,ar,HF Davlan/xlm-roberta-base-wikiann-ner,نهر الأردن,LOC,150,160
+95,ar,HF Davlan/xlm-roberta-base-wikiann-ner,دائرة الأرصاد الجوية الأردنية,ORG,139,168
+96,ar,HF Davlan/xlm-roberta-base-wikiann-ner,الأردن,LOC,7,13
+96,ar,HF Davlan/xlm-roberta-base-wikiann-ner,,ORG,137,138
+96,ar,HF Davlan/xlm-roberta-base-wikiann-ner,وادي الأردن,LOC,261,272
+97,ar,HF Davlan/xlm-roberta-base-wikiann-ner,درنة بليبيا,LOC,28,39
+97,ar,HF Davlan/xlm-roberta-base-wikiann-ner,دان,PER,120,123
+98,ar,HF Davlan/xlm-roberta-base-wikiann-ner,الهيئة الحكومية الدولية,ORG,11,34
+98,ar,HF Davlan/xlm-roberta-base-wikiann-ner,بتغير المناخ,ORG,43,55
+98,ar,HF Davlan/xlm-roberta-base-wikiann-ner,جنوب آسيا,LOC,173,182
+98,ar,HF Davlan/xlm-roberta-base-wikiann-ner,أفريقيا جنوب الصحراء,LOC,199,219
