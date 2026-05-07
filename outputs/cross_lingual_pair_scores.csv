@@ -1,0 +1,11 @@
+topic,en_id,ar_id,matched_cross_lingual_similarity,matched_ar_rank_for_english,best_ar_id_for_english,best_ar_topic_for_english,best_ar_similarity_for_english
+IPCC Sixth Assessment Report,1,79,0.7375,2,81,COP28 fossil fuel transition,0.7516
+COP28 fossil fuel transition,2,81,0.6504,1,81,COP28 fossil fuel transition,0.6504
+EU carbon border adjustment,6,84,0.6928,1,84,EU carbon border adjustment,0.6928
+NASA 2023 warmest year,11,86,0.7282,1,86,NASA 2023 warmest year,0.7282
+Greenland ice sheet loss,12,87,0.714,1,87,Greenland ice sheet loss,0.714
+NOAA atmospheric CO2,16,88,0.6663,1,88,NOAA atmospheric CO2,0.6663
+WMO sea-level rise,18,91,0.6685,2,86,NASA 2023 warmest year,0.6802
+Dead Sea decline,23,94,0.6537,1,94,Dead Sea decline,0.6537
+Jordan water scarcity,27,96,0.6603,1,96,Jordan water scarcity,0.6603
+Jordan solar power,36,103,0.7595,1,103,Jordan solar power,0.7595
